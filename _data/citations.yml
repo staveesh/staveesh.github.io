@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-16'
+  last_updated: '2026-12-21'
 papers:
   lkw1A3oAAAAJ:5nxA0vEk-isC:
     citations: 1
@@ -10,7 +10,7 @@ papers:
     title: 'Beyond Data Points: Regionalizing Crowdsourced Latency Measurements'
     year: '2025'
   lkw1A3oAAAAJ:KlAtU1dfN6UC:
-    citations: 1
+    citations: 2
     title: Characterizing the Impact of Active Queue Management on Speed Test Measurements
     year: '2025'
   lkw1A3oAAAAJ:ULOm3_A8WrAC:
@@ -30,7 +30,7 @@ papers:
     title: 'Less is More: Optimizing Probe Selection Using Shared Latency Anomalies'
     year: '2026'
   lkw1A3oAAAAJ:_FxGoFyzp5QC:
-    citations: 65
+    citations: 66
     title: Estimating WebRTC Video QoE Metrics Without Using Application Headers
     year: '2023'
   lkw1A3oAAAAJ:qxL8FJ1GzNcC:
